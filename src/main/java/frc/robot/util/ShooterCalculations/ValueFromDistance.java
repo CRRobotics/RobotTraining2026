@@ -1,8 +1,8 @@
 package frc.robot.util.ShooterCalculations;
 import java.util.TreeMap;
-import edu.wpi.first.math.geometry.Pose2d;
-import edu.wpi.first.math.geometry.Translation2d;
-import edu.wpi.first.wpilibj.smartdashboard.SmartDashboard;
+import org.wpilib.math.geometry.Pose2d;
+import org.wpilib.math.geometry.Translation2d;
+import org.wpilib.smartdashboard.SmartDashboard;
 import frc.robot.Constants.ShooterConstants;
 
 public class ValueFromDistance {

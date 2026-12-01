@@ -1,6 +1,6 @@
 package frc.robot.util;
 
-import edu.wpi.first.math.controller.ProfiledPIDController;
+import org.wpilib.math.controller.ProfiledPIDController;
 import frc.robot.Constants;
 
 public class ProfiledPID{

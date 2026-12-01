@@ -1,8 +1,8 @@
 package frc.robot.util;
 
-import edu.wpi.first.wpilibj.Servo;
-import edu.wpi.first.wpilibj.Timer;
-import edu.wpi.first.math.MathUtil;
+import org.wpilib.hardware.servo.Servo;
+import org.wpilib.system.Timer;
+import org.wpilib.math.util.MathUtil;
 
 public class LinearServo extends Servo{
     double m_speed;

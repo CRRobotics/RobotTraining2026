@@ -4,7 +4,7 @@ import java.util.TreeMap;
 
 import org.littletonrobotics.junction.Logger;
 
-import edu.wpi.first.wpilibj.smartdashboard.SmartDashboard;
+import org.wpilib.smartdashboard.SmartDashboard;
 
 public class TreeMapChooser{
 
