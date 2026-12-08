@@ -2,8 +2,8 @@ package frc.robot.subsystems;
 
 
 import org.wpilib.smartdashboard.SmartDashboard;
-import org.wpilib.command2.Command;
-import org.wpilib.command2.SubsystemBase;
+import org.wpilib.command3.Command;
+import org.wpilib.command3.Mechanism;
 import frc.robot.Constants.AcquisitionsConstants;
 import frc.robot.Constants.HoodConstants;
 
@@ -20,7 +20,7 @@ import com.revrobotics.spark.SparkMax;
 import com.revrobotics.spark.config.SparkBaseConfig.IdleMode;
 import com.revrobotics.spark.config.SparkMaxConfig;
 
-public class AcquisitionArma extends SubsystemBase {
+public class AcquisitionArma extends Mechanism {
 
     /**
      * Initalize climb motor and sensors
